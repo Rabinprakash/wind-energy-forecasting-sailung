@@ -1,0 +1,28 @@
+{
+    "source": "Global Wind Atlas V4",
+    "crs": "EPSG:4326",
+    "bounds": [
+        85.74875000000009,
+        27.501249999999985,
+        86.24875000000009,
+        27.751249999999985
+    ],
+    "valid_pixels": 20000,
+    "candidate_pixels": 18,
+    "candidate_criteria": {
+        "minimum_wind_speed_100m_ms": 5.0,
+        "minimum_power_density_100m_wm2": 100.0
+    },
+    "summit_coordinates": [
+        27.5616,
+        85.9743
+    ],
+    "limitations": [
+        "Modelled climatological wind resources",
+        "Summit coordinates are provisional",
+        "Reference climatological period not yet verified",
+        "No terrain slope or land-use exclusions",
+        "No measured wind validation",
+        "Candidate pixels are not confirmed turbine sites"
+    ]
+}

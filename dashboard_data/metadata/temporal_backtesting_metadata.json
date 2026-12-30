@@ -1,0 +1,60 @@
+{
+    "analysis": "Temporal backtesting",
+    "evaluation_split": "test",
+    "timezone": "Asia/Kathmandu",
+    "prediction_rows": 260403,
+    "forecast_horizons_hours": [
+        1,
+        6,
+        24,
+        168,
+        720
+    ],
+    "targets": [
+        "wind_speed",
+        "power_density",
+        "energy"
+    ],
+    "models": [
+        "Selected_Baseline",
+        "Random_Forest",
+        "XGBoost",
+        "LSTM",
+        "GRU",
+        "Practical_Selected"
+    ],
+    "grouping_timestamp": "target_timestamp",
+    "grouping_variables": {
+        "monthly": "month",
+        "seasonal": "season",
+        "annual": "year",
+        "hourly": "hour",
+        "diurnal": "time_of_day",
+        "year_month": "year_month"
+    },
+    "season_definition": {
+        "12": "Winter",
+        "1": "Winter",
+        "2": "Winter",
+        "3": "Pre-monsoon",
+        "4": "Pre-monsoon",
+        "5": "Pre-monsoon",
+        "6": "Monsoon",
+        "7": "Monsoon",
+        "8": "Monsoon",
+        "9": "Monsoon",
+        "10": "Post-monsoon",
+        "11": "Post-monsoon"
+    },
+    "selection_source": "final_practical_models.csv",
+    "scientific_figures": 15,
+    "limitations": [
+        "Fixed trained models, not rolling retraining",
+        "Retrospective meteorological inputs",
+        "Temporal dependence between forecast errors",
+        "Unequal sample counts across horizons",
+        "Local calendar boundary effects",
+        "Monthly RMSE depends on resource intensity",
+        "No measured turbine generation"
+    ]
+}

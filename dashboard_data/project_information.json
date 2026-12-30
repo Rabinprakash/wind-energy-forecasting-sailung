@@ -1,0 +1,53 @@
+{
+    "title": "Physics-Informed Wind Energy Resource Assessment and Machine Learning Forecasting in Complex Mountainous Terrain",
+    "subtitle": "A Case Study of Sailung, Nepal",
+    "author": "Rabin Prakash Dahal",
+    "location": {
+        "name": "Sailung, Nepal",
+        "summit_reference_latitude": 27.5616,
+        "summit_reference_longitude": 85.9743,
+        "nasa_latitude": 27.58296,
+        "nasa_longitude": 86.06058,
+        "era5_latitude": 27.5,
+        "era5_longitude": 86.0
+    },
+    "historical_period": "2006-2025",
+    "training_period": "2006-2021",
+    "validation_period": "2022-2023",
+    "test_period": "2024-2025",
+    "timezone": "Asia/Kathmandu",
+    "forecast_horizons_hours": [
+        1,
+        6,
+        24,
+        168,
+        720
+    ],
+    "forecasting_models": [
+        "Persistence",
+        "Climatology",
+        "Random Forest",
+        "XGBoost",
+        "LSTM",
+        "GRU"
+    ],
+    "data_sources": [
+        "NASA POWER",
+        "ERA5 Reanalysis",
+        "Global Wind Atlas",
+        "Copernicus DEM GLO-30"
+    ],
+    "dashboard_type": "Historical research and forecast evaluation",
+    "live_forecasting": false,
+    "measured_turbine_generation": false,
+    "limitations": [
+        "Meteorological data are model-derived",
+        "Turbine energy production is hypothetical",
+        "Complex terrain is imperfectly resolved",
+        "Summit reference coordinates are provisional",
+        "Long-range forecasts are climatological outlooks",
+        "Prediction intervals are empirically calibrated",
+        "Historical feature dataset excludes initial lag hours",
+        "Aggregated forecasts are not single-origin trajectories"
+    ]
+}

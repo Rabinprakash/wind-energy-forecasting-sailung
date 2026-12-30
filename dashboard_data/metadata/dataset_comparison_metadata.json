@@ -1,0 +1,21 @@
+{
+    "period": "2006-2025",
+    "matched_records": 175320,
+    "bias_definition": "ERA5 minus NASA POWER",
+    "nasa_100m_wind": "Variable-shear extrapolation",
+    "era5_100m_wind": "Direct wind vector magnitude",
+    "era5_grid": [
+        27.5,
+        86.0
+    ],
+    "annual_calendar": "UTC",
+    "monthly_seasonal_calendar": "Asia/Kathmandu",
+    "limitations": [
+        "Neither dataset is observational ground truth.",
+        "Different grid elevations and spatial resolutions.",
+        "NASA POWER 100m wind speed is extrapolated.",
+        "Turbine production is hypothetical.",
+        "KS statistics are descriptive because of temporal dependence.",
+        "No causal interpretation of correlation."
+    ]
+}

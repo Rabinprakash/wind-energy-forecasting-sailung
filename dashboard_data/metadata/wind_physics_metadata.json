@@ -1,0 +1,22 @@
+{
+    "records": 175320,
+    "reference_height_m": 50,
+    "minimum_shear_speed_ms": 0.5,
+    "alpha_min": -0.3,
+    "alpha_max": 0.6,
+    "fallback_alpha": 0.14,
+    "valid_raw_shear_records": 168925,
+    "fallback_records": 6395,
+    "clipped_records": 364,
+    "negative_raw_shear_percent": 36.45996744117212,
+    "mean_moist_air_density": 0.9538116474349192,
+    "mean_density_reduction_percent": 22.137824699190293,
+    "limitations": [
+        "Regional gridded meteorological data",
+        "No local mast or LiDAR measurements",
+        "Surface air density used at all hub heights",
+        "Power-law extrapolation is approximate",
+        "Shear clipping and fallback are assumptions",
+        "No terrain acceleration correction"
+    ]
+}

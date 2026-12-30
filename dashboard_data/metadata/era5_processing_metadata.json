@@ -1,0 +1,39 @@
+{
+    "source": "ERA5 hourly time-series",
+    "start_year": 2006,
+    "end_year": 2025,
+    "summit_coordinates_provisional": [
+        27.5616,
+        85.9743
+    ],
+    "nearest_grid": "G2",
+    "regional_records": 1051920,
+    "site_records": 175320,
+    "reference_air_density": 1.225,
+    "turbines": {
+        "conventional_1mw": {
+            "rated_power": 1000,
+            "cut_in": 3.0,
+            "rated_speed": 12.0,
+            "cut_out": 25.0
+        },
+        "low_wind_1mw": {
+            "rated_power": 1000,
+            "cut_in": 2.0,
+            "rated_speed": 8.0,
+            "cut_out": 25.0
+        }
+    },
+    "availability": 0.97,
+    "electrical_efficiency": 0.95,
+    "limitations": [
+        "ERA5 is modelled reanalysis, not local measurements.",
+        "Coarse grid cannot resolve individual mountain ridges.",
+        "Air density uses near-surface thermodynamic variables.",
+        "Only 10m and 100m wind components are directly available.",
+        "Other heights use bounded power-law estimates.",
+        "Turbines are hypothetical reference configurations.",
+        "Hourly accumulation interval requires metadata confirmation.",
+        "No wake, icing or grid curtailment modelling."
+    ]
+}

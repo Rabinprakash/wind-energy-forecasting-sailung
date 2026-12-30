@@ -1,0 +1,59 @@
+{
+    "project": "Sailung Spatial Wind Resource Prediction",
+    "observations": 20000,
+    "features": [
+        "elevation_m",
+        "slope_deg",
+        "aspect_sin",
+        "aspect_cos",
+        "aspect_concentration",
+        "tri_m",
+        "tpi_330m",
+        "tpi_990m",
+        "local_relief_990m",
+        "gentle_slope_fraction"
+    ],
+    "targets": [
+        "wind_speed_100m",
+        "power_density_100m"
+    ],
+    "models": [
+        "Mean_Baseline",
+        "Linear_Regression",
+        "Ridge_Regression",
+        "Random_Forest",
+        "XGBoost"
+    ],
+    "random_state": 42,
+    "validation": {
+        "method": "GroupKFold",
+        "folds": 5,
+        "block_size_m": 5000,
+        "spatial_blocks": 60,
+        "coordinate_system": "EPSG:32645"
+    },
+    "best_models": {
+        "wind_speed_100m": {
+            "model": "XGBoost",
+            "spatial_cv_rmse": 0.5724097187654388,
+            "spatial_cv_r2": 0.4589972967491128,
+            "model_path": "models/spatial/wind_speed_100m_best_model.joblib"
+        },
+        "power_density_100m": {
+            "model": "Random_Forest",
+            "spatial_cv_rmse": 15.336127253277699,
+            "spatial_cv_r2": 0.3759470501988468,
+            "model_path": "models/spatial/power_density_100m_best_model.joblib"
+        }
+    },
+    "limitations": [
+        "Targets are GWA climatological model estimates",
+        "No independent measured wind observations",
+        "Adjacent spatial blocks may remain correlated",
+        "No spatial buffer between training and validation",
+        "Model selection uses the same cross-validation results",
+        "Hyperparameters are fixed preliminary choices",
+        "Negative predictions clipped to zero",
+        "No extrapolation validation outside study region"
+    ]
+}

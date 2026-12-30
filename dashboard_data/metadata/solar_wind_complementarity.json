@@ -1,0 +1,8 @@
+{
+    "hourly_wind_solar_correlation": 0.4401471787195436,
+    "hourly_wpd_solar_correlation": 0.3561779368102838,
+    "daily_wind_solar_correlation": 0.2843034117310574,
+    "daily_wpd_solar_correlation": 0.2529639032704858,
+    "monthly_wind_solar_correlation": 0.5606429780865565,
+    "monthly_wpd_solar_correlation": 0.5913470670206852
+}

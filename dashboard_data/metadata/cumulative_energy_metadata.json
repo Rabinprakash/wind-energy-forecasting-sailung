@@ -1,0 +1,37 @@
+{
+    "analysis": "Rolling forecast energy aggregation",
+    "evaluation_split": "test",
+    "forecast_horizons_hours": [
+        1,
+        6,
+        24,
+        168,
+        720
+    ],
+    "aggregation_windows_hours": {
+        "Daily": 24,
+        "Weekly": 168,
+        "Monthly_30d": 720
+    },
+    "common_hourly_timestamps": 16824,
+    "common_period_start": "2024-01-31 00:00:00+00:00",
+    "common_period_end": "2025-12-31 23:00:00+00:00",
+    "window_type": "Non-overlapping fixed-duration windows",
+    "annual_accounting_timezone": "UTC",
+    "rated_power_kw": 1000,
+    "maximum_hourly_energy_kwh": 921.5,
+    "performance_records": 90,
+    "aggregated_window_records": 24720,
+    "annual_records": 60,
+    "scientific_figures": 9,
+    "limitations": [
+        "Aggregated rolling forecasts are not single-origin trajectories",
+        "Common evaluation period excludes some boundary observations",
+        "Incomplete calendar years are explicitly identified",
+        "Thirty-day windows are not calendar months",
+        "Forecast errors remain temporally correlated",
+        "Hourly prediction intervals cannot simply be summed",
+        "Turbine production is hypothetical",
+        "No measured turbine generation"
+    ]
+}

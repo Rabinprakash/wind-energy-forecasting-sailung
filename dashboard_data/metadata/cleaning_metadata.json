@@ -1,0 +1,23 @@
+{
+    "location": {
+        "name": "Sailung, Dolakha, Nepal",
+        "latitude": 27.58296,
+        "longitude": 86.06058,
+        "timezone": "Asia/Kathmandu",
+        "coordinate_status": "Provisional study location"
+    },
+    "source": "NASA POWER hourly data",
+    "original_records": 175320,
+    "processed_records": 175320,
+    "columns": 40,
+    "duplicate_timestamps": 0,
+    "missing_timestamps": 0,
+    "invalid_rows": 0,
+    "valid_rows": 175320,
+    "timezone": "Asia/Kathmandu",
+    "first_timestamp_utc": "2006-01-01 00:00:00+00:00",
+    "last_timestamp_utc": "2025-12-31 23:00:00+00:00",
+    "first_timestamp_local": "2006-01-01 05:45:00+05:45",
+    "last_timestamp_local": "2026-01-01 04:45:00+05:45",
+    "missing_value_policy": "Preserve missing observations; no automatic interpolation"
+}

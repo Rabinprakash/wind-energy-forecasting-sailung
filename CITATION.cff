@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+
+message: "If you use this research project, please cite it."
+
+title: "Physics-Informed Wind Energy Resource Assessment and Machine Learning Forecasting in Complex Mountainous Terrain: A Case Study of Sailung, Nepal"
+
+authors:
+  - family-names: "Dahal"
+    given-names: "Rabin Prakash"
+
+version: "1.0.0"
+
+repository-code: "https://github.com/Rabinprakash/wind-energy-forecasting-sailung"
+
+keywords:
+  - computational physics
+  - atmospheric physics
+  - wind energy
+  - renewable energy
+  - scientific machine learning
+  - wind power forecasting
+  - random forest
+  - xgboost
+  - lstm
+  - gru
+  - geospatial analysis
+  - uncertainty quantification
+  - Nepal
+
+abstract: >
+  An integrated physics-informed and machine learning
+  framework for wind energy resource assessment and
+  multi-horizon forecasting in the complex mountainous
+  terrain of Sailung, Nepal. The project combines
+  historical atmospheric data, terrain analysis,
+  hypothetical turbine modelling, deterministic
+  forecasting, extreme-event assessment, physical
+  consistency diagnostics and empirical uncertainty
+  calibration.
+license: MIT

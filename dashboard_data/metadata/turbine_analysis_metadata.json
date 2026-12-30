@@ -1,0 +1,77 @@
+{
+    "location": {
+        "name": "Sailung, Dolakha, Nepal",
+        "latitude": 27.58296,
+        "longitude": 86.06058,
+        "timezone": "Asia/Kathmandu",
+        "coordinate_status": "Provisional study location"
+    },
+    "records": 175320,
+    "reference_air_density": 1.225,
+    "mean_local_air_density": 0.9538116474349192,
+    "annualization_hours": 8766,
+    "turbines": {
+        "conventional_1mw": {
+            "name": "Conventional 1 MW",
+            "rated_power_kw": 1000,
+            "hub_height_m": 100,
+            "cut_in": 3.0,
+            "rated_speed": 12.0,
+            "cut_out": 25.0,
+            "availability": 0.97,
+            "electrical_loss": 0.05
+        },
+        "low_wind_1mw": {
+            "name": "Low-wind 1 MW",
+            "rated_power_kw": 1000,
+            "hub_height_m": 100,
+            "cut_in": 2.0,
+            "rated_speed": 8.0,
+            "cut_out": 25.0,
+            "availability": 0.97,
+            "electrical_loss": 0.05
+        },
+        "distributed_100kw": {
+            "name": "Distributed 100 kW",
+            "rated_power_kw": 100,
+            "hub_height_m": 50,
+            "cut_in": 2.5,
+            "rated_speed": 10.0,
+            "cut_out": 25.0,
+            "availability": 0.97,
+            "electrical_loss": 0.05
+        },
+        "micro_10kw": {
+            "name": "Micro wind 10 kW",
+            "rated_power_kw": 10,
+            "hub_height_m": 20,
+            "cut_in": 2.0,
+            "rated_speed": 9.0,
+            "cut_out": 25.0,
+            "availability": 0.97,
+            "electrical_loss": 0.05
+        }
+    },
+    "shear_scenarios": [
+        "variable_shear",
+        "fixed_shear"
+    ],
+    "power_curve": "Simplified density-adjusted cubic",
+    "annual_calendar": "UTC",
+    "forecast_reference_target": "low_wind_1mw_variable_shear_energy_kwh",
+    "limitations": [
+        "Hypothetical turbine configurations",
+        "No manufacturer-certified power curves",
+        "No measured turbine electricity production",
+        "No validated rotor diameter or specific power",
+        "Regional gridded meteorological data",
+        "Approximate hub-height extrapolation",
+        "Constant expected availability",
+        "Constant assumed electrical losses",
+        "No wake or icing losses",
+        "No turbulence or gust-load modelling",
+        "No grid curtailment",
+        "Wind speed multipliers are sensitivity scenarios",
+        "Not a commercial wind farm feasibility study"
+    ]
+}

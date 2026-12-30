@@ -1,0 +1,38 @@
+{
+    "models": [
+        "Selected_Baseline",
+        "Random_Forest",
+        "XGBoost",
+        "LSTM",
+        "GRU"
+    ],
+    "targets": [
+        "wind_speed",
+        "power_density",
+        "energy"
+    ],
+    "forecast_horizons_hours": [
+        1,
+        6,
+        24,
+        168,
+        720
+    ],
+    "evaluation_records": 150,
+    "aligned_prediction_rows": 520446,
+    "primary_selection": "Minimum validation RMSE",
+    "practical_selection": "Sensitivity analysis using minimum 1% validation RMSE improvement over baseline",
+    "test_rankings": "Descriptive only",
+    "forecast_origin_alignment": "Verified",
+    "actual_target_alignment": "Verified",
+    "stored_rmse": "Verified",
+    "runtime_source": "Recorded local training logs",
+    "scientific_figures": 16,
+    "limitations": [
+        "Single chronological test period",
+        "Single random seed for neural networks",
+        "Different feature representations across model families",
+        "Retrospective meteorological inputs",
+        "Hypothetical turbine energy production"
+    ]
+}

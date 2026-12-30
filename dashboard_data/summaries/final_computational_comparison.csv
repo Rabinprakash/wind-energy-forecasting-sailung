@@ -1,0 +1,5 @@
+model,runtime_minutes,trained_models
+Random_Forest,102.47,15
+XGBoost,7.51,15
+LSTM,55.85,5
+GRU,53.38,5

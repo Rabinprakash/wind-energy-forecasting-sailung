@@ -1,0 +1,32 @@
+{
+    "methodology": "Empirical residual quantile intervals",
+    "calibration_split": "validation",
+    "evaluation_split": "test",
+    "calibration_methods": [
+        "Global",
+        "Seasonal"
+    ],
+    "nominal_coverage_levels": [
+        0.8,
+        0.9,
+        0.95,
+        0.99
+    ],
+    "timezone": "Asia/Kathmandu",
+    "maximum_hourly_energy_kwh": 921.5,
+    "calibration_records": 1800,
+    "performance_records": 720,
+    "seasonal_records": 2880,
+    "prediction_rows": 2083224,
+    "scientific_figures": 12,
+    "limitations": [
+        "Residuals are temporally dependent",
+        "No formal finite-sample coverage guarantee",
+        "Validation data also used for model selection",
+        "Intervals assume reasonably stable residual distributions",
+        "Seasonal calibration may have fewer extreme observations",
+        "Pointwise intervals are not simultaneous trajectory intervals",
+        "Meteorological targets are model-derived",
+        "Turbine production is hypothetical"
+    ]
+}

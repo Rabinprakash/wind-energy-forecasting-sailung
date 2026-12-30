@@ -1,0 +1,10 @@
+target,threshold_name,percentile,threshold,unit
+wind_speed,P90,0.9,3.7347164154052734,m/s
+wind_speed,P95,0.95,4.293790364265441,m/s
+wind_speed,P99,0.99,5.544521155357367,m/s
+power_density,P90,0.9,24.470656394958503,W/m²
+power_density,P95,0.95,36.971298027038564,W/m²
+power_density,P99,0.99,79.46864784240739,W/m²
+energy,P90,0.9,58.42034301757815,kWh
+energy,P95,0.95,95.73599357604976,kWh
+energy,P99,0.99,222.59477127075246,kWh

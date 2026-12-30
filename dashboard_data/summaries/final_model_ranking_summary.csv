@@ -1,0 +1,6 @@
+model,test_wins,mean_test_rank
+Selected_Baseline,4,3.533333333333333
+Random_Forest,2,2.8666666666666667
+XGBoost,0,3.466666666666667
+LSTM,2,3.1333333333333333
+GRU,7,2.0

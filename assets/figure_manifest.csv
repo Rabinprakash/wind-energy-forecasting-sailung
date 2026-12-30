@@ -1,0 +1,14 @@
+figure,original_file,published_file,size_mb
+01_spatial_wind_resource,figures/gwa_wind_speed_100m.png,assets/figures/01_spatial_wind_resource.png,0.234
+02_terrain_analysis,figures/terrain_elevation.png,assets/figures/02_terrain_analysis.png,0.203
+03_wind_distribution,figures/monthly_weibull_scale.png,assets/figures/03_wind_distribution.png,0.178
+04_wind_rose,figures/wind_power_rose.png,assets/figures/04_wind_rose.png,0.426
+05_turbine_power_curve,figures/turbine_power_curves.png,assets/figures/05_turbine_power_curve.png,0.256
+07_temporal_model_comparison,figures/final_wind_speed_rmse.png,assets/figures/07_temporal_model_comparison.png,0.247
+08_seasonal_backtesting,figures/backtesting_energy_seasonal_skill.png,assets/figures/08_seasonal_backtesting.png,0.149
+09_extreme_events,figures/extreme_energy_f1.png,assets/figures/09_extreme_events.png,0.241
+10_physical_consistency,figures/physical_energy_rmse.png,assets/figures/10_physical_consistency.png,0.167
+11_prediction_uncertainty,figures/uncertainty_energy_forecast_example.png,assets/figures/11_prediction_uncertainty.png,0.332
+12_uncertainty_reliability,figures/uncertainty_energy_reliability.png,assets/figures/12_uncertainty_reliability.png,0.274
+13_cumulative_energy,figures/cumulative_energy_trajectories.png,assets/figures/13_cumulative_energy.png,0.346
+14_energy_aggregation,figures/cumulative_energy_monthly_30d_nrmse.png,assets/figures/14_energy_aggregation.png,0.279

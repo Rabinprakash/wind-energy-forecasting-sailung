@@ -1,0 +1,53 @@
+{
+    "threshold_source": "Training period only",
+    "percentiles": [
+        0.9,
+        0.95,
+        0.99
+    ],
+    "thresholds": {
+        "wind_speed": {
+            "P90": 3.7347164154052734,
+            "P95": 4.293790364265441,
+            "P99": 5.544521155357367
+        },
+        "power_density": {
+            "P90": 24.470656394958503,
+            "P95": 36.971298027038564,
+            "P99": 79.46864784240739
+        },
+        "energy": {
+            "P90": 58.42034301757815,
+            "P95": 95.73599357604976,
+            "P99": 222.59477127075246
+        }
+    },
+    "evaluation_split": "test",
+    "forecast_horizons_hours": [
+        1,
+        6,
+        24,
+        168,
+        720
+    ],
+    "models": [
+        "Selected_Baseline",
+        "Random_Forest",
+        "XGBoost",
+        "LSTM",
+        "GRU",
+        "Practical_Selected"
+    ],
+    "event_records": 270,
+    "intensity_records": 270,
+    "decile_records": 756,
+    "scientific_figures": 15,
+    "limitations": [
+        "Percentile events are statistical high-resource events",
+        "Not meteorological hazard thresholds",
+        "No measured turbine generation",
+        "Test intensity bins are descriptive only",
+        "Repeated values can reduce the number of decile bins",
+        "Undefined event metrics are retained as NaN"
+    ]
+}

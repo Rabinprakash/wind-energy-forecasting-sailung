@@ -1,0 +1,66 @@
+{
+    "observations": 20000,
+    "selected_models": {
+        "wind_speed_100m": "XGBoost",
+        "power_density_100m": "Random_Forest"
+    },
+    "feature_sets": {
+        "All terrain features": [
+            "elevation_m",
+            "slope_deg",
+            "aspect_sin",
+            "aspect_cos",
+            "aspect_concentration",
+            "tri_m",
+            "tpi_330m",
+            "tpi_990m",
+            "local_relief_990m",
+            "gentle_slope_fraction"
+        ],
+        "Elevation only": [
+            "elevation_m"
+        ],
+        "TPI 990m only": [
+            "tpi_990m"
+        ],
+        "Both TPI features": [
+            "tpi_330m",
+            "tpi_990m"
+        ],
+        "Without TPI 990m": [
+            "elevation_m",
+            "slope_deg",
+            "aspect_sin",
+            "aspect_cos",
+            "aspect_concentration",
+            "tri_m",
+            "tpi_330m",
+            "local_relief_990m",
+            "gentle_slope_fraction"
+        ],
+        "Without both TPI features": [
+            "elevation_m",
+            "slope_deg",
+            "aspect_sin",
+            "aspect_cos",
+            "aspect_concentration",
+            "tri_m",
+            "local_relief_990m",
+            "gentle_slope_fraction"
+        ]
+    },
+    "block_sizes_m": [
+        2500,
+        5000,
+        10000
+    ],
+    "validation_folds": 5,
+    "limitations": [
+        "GWA estimates are reference targets",
+        "No independent measured wind observations",
+        "Fixed model hyperparameters",
+        "No spatial buffer between blocks",
+        "Block sensitivity is exploratory",
+        "Permutation importance is not causal importance"
+    ]
+}

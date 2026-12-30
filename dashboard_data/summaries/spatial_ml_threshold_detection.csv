@@ -1,0 +1,7 @@
+target,threshold,reference_pixels,predicted_pixels,true_positive,false_positive,false_negative,precision,recall
+wind_speed_100m,3,3102,1763,1022,741,2080,0.5796937039137833,0.329464861379755
+wind_speed_100m,4,349,4,2,2,347,0.5,0.0057306590257879654
+wind_speed_100m,5,18,0,0,0,18,,0.0
+power_density_100m,50,1359,690,261,429,1098,0.3782608695652174,0.19205298013245034
+power_density_100m,100,166,0,0,0,166,,0.0
+power_density_100m,150,19,0,0,0,19,,0.0

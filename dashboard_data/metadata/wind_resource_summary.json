@@ -1,0 +1,39 @@
+{
+    "hub_height_m": 100,
+    "records": 175320,
+    "mean_wind_speed_ms": 2.2938029589913076,
+    "mean_wpd_wm2": 10.10199129527141,
+    "mean_air_density_kgm3": 0.9538116474349192,
+    "calm_threshold_ms": 0.5,
+    "calm_hours_percent": 1.901095140314853,
+    "best_distribution_AIC": "Weibull",
+    "best_distribution_KS": "Weibull",
+    "dominant_wind_direction": "SW",
+    "dominant_energy_direction": "WSW",
+    "windiest_month": "Apr",
+    "highest_wpd_month": "Apr",
+    "windiest_season": "Pre-monsoon",
+    "highest_wpd_season": "Pre-monsoon",
+    "annual_mean_speed_variability_percent": 3.3056005721572435,
+    "autocorrelation_1h": 0.9249872126420293,
+    "autocorrelation_6h": 0.240985089308522,
+    "autocorrelation_24h": 0.6466163987472578,
+    "autocorrelation_168h": 0.4821831907196255,
+    "solar_wind_complementarity": {
+        "hourly_wind_solar_correlation": 0.4401471787195436,
+        "hourly_wpd_solar_correlation": 0.3561779368102838,
+        "daily_wind_solar_correlation": 0.2843034117310574,
+        "daily_wpd_solar_correlation": 0.2529639032704858,
+        "monthly_wind_solar_correlation": 0.5606429780865565,
+        "monthly_wpd_solar_correlation": 0.5913470670206852
+    },
+    "limitations": [
+        "Regional NASA POWER gridded estimates",
+        "Extrapolated hub-height wind speeds",
+        "50 m wind direction used as hub-height proxy",
+        "Distribution fits assume stationary marginal statistics",
+        "Theoretical WPD uses constant mean air density",
+        "AIC, BIC and KS used as descriptive fit diagnostics",
+        "Hourly wind data cannot resolve turbulence or gust extremes"
+    ]
+}

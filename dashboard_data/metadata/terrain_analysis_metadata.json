@@ -1,0 +1,28 @@
+{
+    "terrain_source": "Copernicus GLO-30 DSM",
+    "wind_source": "Global Wind Atlas V4",
+    "terrain_resolution_m": 30,
+    "terrain_crs": "EPSG:32645",
+    "integrated_crs": "EPSG:4326",
+    "spatial_pixels": 20000,
+    "resource_candidates": 18,
+    "terrain_candidates": 0,
+    "candidate_clusters": 0,
+    "screening_thresholds": {
+        "wind_speed_ms": 5.0,
+        "power_density_wm2": 100.0,
+        "maximum_mean_slope_deg": 15.0
+    },
+    "limitations": [
+        "DEM is a digital surface model",
+        "ISA density is theoretical",
+        "GWA power density retained without correction",
+        "Terrain values aggregated to GWA pixels",
+        "Slope threshold is exploratory",
+        "Spatial correlations are descriptive",
+        "No road or grid connectivity analysis",
+        "No environmental or land ownership exclusions",
+        "No geotechnical investigation",
+        "No measured wind validation"
+    ]
+}

@@ -1,0 +1,23 @@
+{
+    "evaluation_split": "test",
+    "density_assumption": "Forecast-origin density persistence",
+    "rated_power_kw": 1000.0,
+    "cut_in_speed_ms": 2.0,
+    "rated_speed_ms": 8.0,
+    "cut_out_speed_ms": 25.0,
+    "reference_density": 1.225,
+    "availability": 0.97,
+    "electrical_efficiency": 0.95,
+    "maximum_hourly_energy_kwh": 921.5,
+    "performance_records": 60,
+    "consistency_records": 30,
+    "scientific_figures": 8,
+    "limitations": [
+        "Future density is not explicitly forecast",
+        "Density persistence is an approximation",
+        "Turbine power curve is hypothetical",
+        "Nonlinear transformations of mean forecasts need not equal mean transformed forecasts",
+        "Disagreement is not necessarily a physical violation",
+        "Test comparison is descriptive, not model selection"
+    ]
+}
