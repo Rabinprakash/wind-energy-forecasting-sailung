@@ -10,6 +10,8 @@
 ![Research](https://img.shields.io/badge/Research-Computational%20Physics-purple)
 ![Data](https://img.shields.io/badge/Data-2006--2025-blue)
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sailung-wind-energy.streamlit.app/)
+
 **Author:** Rabin Prakash Dahal
 
 **Research domains:** Computational Physics | Atmospheric Physics |
@@ -644,7 +646,7 @@ The Streamlit application contains fourteen research modules:
 The dashboard supports interactive scientific visualizations,
 forecast exploration, model comparisons and CSV exports.
 
-**Public dashboard:** Deployment pending.
+**Public dashboard:** [Launch Interactive Dashboard](https://sailung-wind-energy.streamlit.app/)
 
 The application displays precomputed historical forecasts,
 not live meteorological predictions.
